@@ -12,4 +12,4 @@ MoviSimple es una aplicación web (o CLI) que simula el transporte de pasajeros 
 
 - [Casos de Uso](https://github.com/Edwin5659w/MoviSimple.wiki.git)
 
-- 
+- [Tabla de relación entre Requisitos No Funcionales y Casos de Uso](https://github.com/Edwin5659w/MoviSimple.wiki.git)
