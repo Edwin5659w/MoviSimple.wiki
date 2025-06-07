@@ -1,4 +1,4 @@
-🛠 # Requisitos Funcionales
+# Requisitos Funcionales 🛠
 Estos definen las funcionalidades clave del sistema:
 
 - Registro de usuarios con nombre, correo y contraseña.
@@ -15,7 +15,7 @@ Estos definen las funcionalidades clave del sistema:
 
 - Reinicio de la interfaz tras finalizar un viaje.
 
-🔒 # Requisitos No Funcionales
+# Requisitos No Funcionales 🔒
 Estos definen restricciones de calidad y operativas:
 
 - Persistencia de datos de usuarios en un archivo users.txt.
