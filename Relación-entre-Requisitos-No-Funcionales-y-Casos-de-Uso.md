@@ -1,5 +1,3 @@
-# 🔗 Relación entre Requisitos No Funcionales y Casos de Uso
-
 Esta tabla muestra cómo cada requisito no funcional respalda uno o más casos de uso, garantizando calidad técnica, usabilidad y correcto funcionamiento del sistema.
 
 | Requisito No Funcional                                        | Casos de Uso Relacionados                                  |
